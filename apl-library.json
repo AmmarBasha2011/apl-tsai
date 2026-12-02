@@ -1,0 +1,18 @@
+{
+  "name": "tsai",
+  "version": "1.0.0",
+  "title": "مكتبة tsai للغة APL",
+  "description": "التعلم العميق للسلاسل الزمنية. كلمات عربية للغة APL تلف حزمة tsai.",
+  "entry": "tsai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tsai"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tsai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tsai"
+}
